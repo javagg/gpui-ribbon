@@ -1,0 +1,3 @@
+[workspace]
+members = ["gpui-ribbon", "gpui-ribbon-demo"]
+resolver = "2"
